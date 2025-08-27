@@ -2,190 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day 1 class</title>
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>css</title>
+    <link rel="stylesheet" href="/Frontend/css/style.css">
 </head>
 <body>
-
-    <h1>website</h1>
-    <h2>website</h2>
-    <h3>website</h3>    
-    <h4>website</h4>    
-    <h5>website</h5>
-    <p>A <b>website</b> is a collection of <u>web pages</u> that are hosted on a server and can be accessed via the internet. It's like a digital storefront or a platform where you can share <i>information, provide services, or sell products.</i></p>
-   <a href="/Frontend/html/example.html">Example</a><br>
-   <!-- image tag -->
-   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzOwvxX0s4ygZs6kJoUFs3tBSls8-2NaLupA&s" alt="flower"><br>
-   <img src="flower.jpeg" alt="123">
-   <!-- ctrl + j for opem terminal -->
-<!-- two type of lists ordered lis and unordered list -->
- <ul>
-    <li>malaika</li>
-    <li>computer</li>
-    <li>20</li>
- </ul>
- <ol>
-    <li>malaika</li>
-    <li>computer</li>
-    <li>20</li> 
- </ol>
- <!-- tables in html -->
-<table>
-    <thead>
-        <tr>
-            <th>name</th>
-            <th>age</th>
-            <th>roll no</th>
-        </tr>
-    </thead>
-    <tbody>
-    <tr>
-        <td>malaika</td>
-        <td>20</td>
-        <td>45</td>
-    </tr>
-    <tr>
-        <td>umaima</td>
-        <td>21</td>
-        <td>60</td>
-    </tr>
-    </tbody>
-    </table>
-     <!-- how to use div and span -->
-      <div>
-        any thing write here and this take full space
-      </div>
-      <span>818</span>
-      <div>
-      <form action="/index.php"></form>
-      <input type="text" placeholder="please enter you username"></div>
-      <hr>
-      <input type="number" placeholder="enter number"><hr>
-      <input type="email" placeholder="enter you gmail">
-      <hr>
-      <!-- how to create button-->
-     <button>submit</button>
-     <hr>
-<!-- slect feild form -->
-<div>
-     <select name="city" id="">
-    <option value="lahore">lahore</option>
-    <option value="gujrat">gujrat</option>
-    <option value="faisalabad">faisalabad</option>
- </select>
-</div>
-<hr>
-<h2>Gander</h2>
-<input type="radio" name="gander" id="" value="male">Male <br>
-<input type="radio" name="gander" id="" value="female">Female
+    <h1>Task 1</h1>
+<h3>Simple login form</h3>
+    <p>Enter your username:</p>
+    <input type="text" placeholder="username">
+    <p>Enter your password:</p>
+    <input type="password" placeholder="password">
+    <br>
+<button>submit</button>
 <br>
-<h2>checkbox</h2>
-<input type="checkbox" name="" id="">
-<!-- text area -->
- <textarea name="suggestion" id="101" placeholder="leave afeedback" rows="5">feedback</textarea>
-
-
-
-
-
-
-
-
-
- <!-- ctrl + speacebar -->
-  <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>HTML Forms Examples</title>
-</head>
-<body>
-
-  <h2>1. Basic Form Structure</h2>
-  <form action="/submit" method="post">
-    <label for="username">Username:</label>
-    <input type="text" id="username" name="username">
-    <br><br>
-    <input type="submit" value="Submit">
-  </form>
-  <hr>
-
-  <h2>2. Text, Password, and Email Inputs</h2>
-  <form>
-    Name: <input type="text" name="name"><br><br>
-    Password: <input type="password" name="password"><br><br>
-    Email: <input type="email" name="email"><br><br>
-    <input type="submit" value="Login">
-  </form>
-  <hr>
-
-  <h2>3. Radio Buttons</h2>
-  <form>
-    Gender: <br>
-    <input type="radio" name="gender" value="male"> Male <br>
-    <input type="radio" name="gender" value="female"> Female <br>
-    <input type="radio" name="gender" value="other"> Other <br>
-  </form>
-  <hr>
-
-  <h2>4. Checkboxes</h2>
-  <form>
-    Select your hobbies: <br>
-    <input type="checkbox" name="hobby" value="reading"> Reading <br>
-    <input type="checkbox" name="hobby" value="sports"> Sports <br>
-    <input type="checkbox" name="hobby" value="music"> Music <br>
-  </form>
-  <hr>
-
-  <h2>5. Dropdown (Select)</h2>
-  <form>
-    Choose a country: 
-    <select name="country">
-      <option value="pakistan">Pakistan</option>
-      <option value="usa">USA</option>
-      <option value="uk">UK</option>
-      <option value="canada">Canada</option>
-    </select>
-  </form>
-  <hr>
-
-  <h2>6. Textarea</h2>
-  <form>
-    Write a message: <br>
-    <textarea name="message" rows="4" cols="30"></textarea>
-  </form>
-  <hr>
-
-  <h2>7. Number, Date, and Color Inputs</h2>
-  <form>
-    Age: <input type="number" name="age"><br><br>
-    Birthday: <input type="date" name="birthday"><br><br>
-    Favorite Color: <input type="color" name="favcolor"><br><br>
-  </form>
-  <hr>
-
-  <h2>8. File Upload</h2>
-  <form>
-    Upload a file: 
-    <input type="file" name="myfile">
-  </form>
-  <hr>
-
-  <h2>9. Hidden Input</h2>
-  <form>
-    <input type="hidden" name="userid" value="12345">
-    <input type="submit" value="Submit with Hidden Data">
-  </form>
-  <hr>
-
-  <h2>10. Buttons</h2>
-  <form>
-    <input type="button" value="Click Me">
-    <button type="submit">Submit Button</button>
-    <button type="reset">Reset Form</button>
-  </form>
-
-</body>
-</html>
+<hr>
 </body>
 </html>
